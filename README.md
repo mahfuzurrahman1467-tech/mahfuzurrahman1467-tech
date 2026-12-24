@@ -1,28 +1,38 @@
 ## Hi, I'm Mahfuz Tawhid
 
-Web designer and digital marketer in Dhaka, Bangladesh. I design and build websites and web apps with AI as my co-pilot, then help businesses get customers to them.
+I design and build websites and apps, and use AI to take repetitive work off a team. Based in Dhaka, Bangladesh.
 
 Open to freelance projects and full-time roles.
 
-**Portfolio:** [mahfuz-tawhid.netlify.app](https://mahfuz-tawhid.netlify.app) · **LinkedIn:** [Mahfuz Tawhid](https://www.linkedin.com/in/mahfuz-tawhid-4633b132a/)
+**[See my portfolio](https://mahfuz-tawhid.pages.dev)** (13 websites and 8 apps) · [LinkedIn](https://www.linkedin.com/in/mahfuz-tawhid-4633b132a/)
 
----
+<a href="https://github.com/mahfuzurrahman1467-tech/tableos-case-study"><img src="https://github.com/mahfuzurrahman1467-tech/tableos-case-study/raw/main/screens/demo.webp" alt="TableOS restaurant app screens turning on phones" width="560"></a>
 
-### Selected work
+### Apps
 
-| | Project | What it is |
+| Project | What it does | Status |
 |---|---|---|
-| ☕ | **[Morrow](https://github.com/mahfuzurrahman1467-tech/morrow-coffee)** · [live](https://morrow-demo.netlify.app) | Concept site for a specialty café. A 3D cup, a clock that keeps real time, a receipt that prints as you scroll. |
-| 📊 | **[AdPortal](https://github.com/mahfuzurrahman1467-tech/ad-portal-case-study)** · case study | Client dashboard for a Meta and TikTok ad agency: wallet top-ups, ad accounts, requests, chat and an admin panel. |
-| 👤 | **[Portfolio](https://github.com/mahfuzurrahman1467-tech/portfolio)** · [live](https://mahfuz-tawhid.netlify.app) | My own site. A giant name that slides behind the photo, smooth scroll, built to load fast on phones. |
+| **[TableOS](https://github.com/mahfuzurrahman1467-tech/tableos-case-study)** · [try it](https://tableos-demo.pages.dev) | One QR code connects a restaurant's guests, kitchen and owner | Prototype |
+| **[Customer care app](https://github.com/mahfuzurrahman1467-tech/customer-care-app-case-study)** | A bot answers shop customers, staff call the ready buyers | Test version |
+| **[AI Visibility Checker](https://github.com/mahfuzurrahman1467-tech/ai-visibility-checker-case-study)** · [try it](https://ai-visibility-demo.pages.dev) | Shows if AI recommends your business, and what to fix | Demo, sample data |
+| **[AdPortal](https://github.com/mahfuzurrahman1467-tech/ad-portal-case-study)** | Wallet, ad accounts and support for an ad agency's clients | Live client project |
+
+### Websites
+
+| Project | What it is |
+|---|---|
+| **[Morrow](https://github.com/mahfuzurrahman1467-tech/morrow-coffee)** · [live](https://morrow-coffee-demo-92c.pages.dev) | Concept site for a café: a 3D cup, a clock that keeps real time, a receipt that prints as you scroll |
+| **[Portfolio](https://github.com/mahfuzurrahman1467-tech/portfolio)** · [live](https://mahfuz-tawhid.pages.dev) | My own site, with every project on it |
+
+App code is private, so those pages show the screens and explain what was built. Morrow and Portfolio have their code here.
 
 ### What I work with
 
-**Build:** HTML, CSS, JavaScript, Next.js, Tailwind, Supabase, Three.js, GSAP, Lenis
-**Ship:** Netlify, Cloudflare, WordPress + WooCommerce
-**Market:** Meta and TikTok ads, Google Tag Manager, landing pages, short-form video
-**AI:** Claude Code for building, ChatGPT and Google Flow for images and video
+- **Design:** UI/UX, clickable prototypes, phone-first layouts
+- **Build:** HTML, CSS, JavaScript, Next.js, Tailwind, Supabase, Three.js, GSAP, WordPress and WooCommerce
+- **AI:** chatbots, automatic reports and AI systems for businesses
+- **Hosting:** Cloudflare, Netlify
 
 ### How I work
 
-I start from what the business needs to sell, design the page around it, build it, check it on a real phone, and ship it to a live link. Every project here has one you can open.
+I look for the one job that takes a team the most time, show a simple plan and a first look, build it, then test it with real work.
